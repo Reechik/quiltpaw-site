@@ -3,20 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quiltpaw</title>
+<title>Quiltpaw: pet care log and reminders</title>
+<meta name="description" content="Log your pets' meals, walks and medicine in one tap, and see what's due next. No account, no ads.">
+<link rel="icon" href="img/icon.svg">
 <style>
   :root { color-scheme: light dark; --paper:#FBF6EF; --ink:#3B2F2A; --accent:#A34A2E; }
   @media (prefers-color-scheme: dark) { :root { --paper:#1E1815; --ink:#F5EBE1; --accent:#F0A887; } }
-  body { margin:0 auto; max-width:40rem; padding:2rem 1.25rem 4rem; background:var(--paper); color:var(--ink);
+  body { margin:0 auto; max-width:56rem; padding:2rem 1.25rem 4rem; background:var(--paper); color:var(--ink);
          font:1.0625rem/1.6 -apple-system, system-ui, sans-serif; overflow-wrap:break-word; }
   h1, h2 { line-height:1.25; } h2 { margin-top:2rem; font-size:1.25rem; }
   a { color:var(--accent); }
+  header { text-align:center; } header img { width:6rem; height:6rem; border-radius:22%; }
+  h1 { font-size:2.5rem; margin:.75rem 0 0; }
+  .tag { font-size:1.25rem; margin:.25rem 0 1rem; }
+  .soon { display:inline-block; border:2px solid var(--accent); border-radius:2rem; padding:.35rem 1.1rem; color:var(--accent); font-weight:600; }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit, minmax(10rem, 1fr)); gap:1rem; margin:2.5rem 0; }
+  .shots img { width:100%; height:auto; border-radius:1.25rem; box-shadow:0 4px 18px rgb(0 0 0 / .18); }
+  .features { display:grid; grid-template-columns:repeat(auto-fit, minmax(15rem, 1fr)); gap:0 2rem; }
+  footer { margin-top:3rem; text-align:center; }
 </style>
 </head>
 <body>
+<header>
+<img src="img/icon.svg" alt="Quiltpaw icon">
 <h1>Quiltpaw</h1>
-<p>A cozy iPhone app for keeping track of your pets' daily care.</p>
-<p><a href="support.html">Support</a></p>
-<p><a href="privacy.html">Privacy policy</a></p>
+<p class="tag">Who fed the cat? A cozy, private log for your pets' daily care.</p>
+<p class="soon">Coming soon for iPhone</p>
+</header>
+<main>
+<div class="shots">
+<img src="img/1-home.jpg" width="600" height="1304" alt="Home screen with a card for each pet">
+<img src="img/2-reminders.jpg" width="600" height="1304" alt="Reminders for a pet">
+<img src="img/3-history.jpg" width="600" height="1304" alt="History of logged care">
+<img src="img/4-past-day.jpg" width="600" height="1304" alt="Looking back at an earlier day">
+</div>
+<div class="features">
+<section><h2>Log in one tap</h2><p>Record feeding, walks, medicine, litter cleaning and water changes, or add your own kind of care. Tapped by mistake? Undo it.</p></section>
+<section><h2>Know what's done</h2><p>Each pet has a card showing what's been done today, the last care given and what's next. Look back at any earlier day, and add a note or correct an entry.</p></section>
+<section><h2>Get reminded</h2><p>Set reminders every day, every few days or every few weeks. Log the care up to two hours early and that reminder is taken care of.</p></section>
+<section><h2>See what's next</h2><p>Add the Lock Screen widget to see the next task without opening the app.</p></section>
+<section><h2>Any pet</h2><p>Dogs, cats, birds, fish, rabbits, reptiles and more, each with a name, photo and birthday.</p></section>
+<section><h2>Private by design</h2><p>No account. No ads. No tracking. What you log is stored on your iPhone, and Quiltpaw sends none of it to us.</p></section>
+</div>
+</main>
+<footer>
+<p><a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></p>
+</footer>
 </body>
 </html>
